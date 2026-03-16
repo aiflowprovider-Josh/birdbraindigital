@@ -1,0 +1,878 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<!--
+  ____                 _           _ _
+ |  _ \ ___ _ __ _ __ | | _____  _(_) |_ _   _
+ | |_) / _ \ '__| '_ \| |/ _ \ \/ / | __| | | |
+ |  __/  __/ |  | |_) | |  __/>  <| | |_| |_| |
+ |_|   \___|_|  | .__/|_|\___/_/\_\_|\__|\__, |
+                |_|                       |___/
+-->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Birdbrain Digital — AI-Powered Web Design & AEO for Local Businesses</title>
+<meta name="description" content="Birdbrain Digital builds AEO-optimized websites for contractors and trades in the Chicago suburbs. Get found by Google AI, ChatGPT, Siri, and Alexa — before your competitors.">
+<link rel="canonical" href="https://birdbraindigital.com">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Birdbrain Digital — AI-Powered Web Design & AEO">
+<meta property="og:description" content="Websites optimized for Google, Gemini, ChatGPT, Siri, and Alexa. Your customers are asking AI where to go — make sure the answer is you.">
+<meta property="og:url" content="https://birdbraindigital.com">
+<meta property="og:site_name" content="Birdbrain Digital">
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+<link href="https://api.fontshare.com/v2/css?f[]=clash-display@400,500,600,700&f[]=satoshi@300,400,500,700&display=swap" rel="stylesheet">
+
+<!-- Styles -->
+<link rel="stylesheet" href="./base.css">
+<link rel="stylesheet" href="./style.css">
+<link rel="stylesheet" href="./portfolio.css">
+<link rel="stylesheet" href="./new-sections.css">
+<link rel="stylesheet" href="./case-study.css">
+
+<!-- JSON-LD Structured Data -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "Birdbrain Digital",
+  "description": "AI-powered web design and Answer Engine Optimization (AEO) for local service businesses.",
+  "url": "https://birdbraindigital.com",
+  "email": "joshua@birdbraindigital.com",
+  "areaServed": {
+    "@type": "Place",
+    "name": "Chicago suburbs, Illinois"
+  },
+  "founder": {
+    "@type": "Person",
+    "name": "Joshua Glenn"
+  },
+  "priceRange": "$495-$695/mo",
+  "serviceType": ["Web Design", "AEO Optimization", "SEO", "Schema Markup"]
+}
+</script>
+  <meta name="robots" content="index, follow">
+</head>
+<form name="contact" data-netlify="true" netlify-honeypot="bot-field" hidden>
+  <input type="hidden" name="form-name" value="contact">
+  <input name="bot-field">
+  <input name="name">
+  <input name="email">
+  <input name="phone">
+  <input name="message">
+</form>
+<!-- Netlify Forms detection -->
+<form name="contact" netlify netlify-honeypot="bot-field" hidden>
+  <input type="text" name="name">
+  <input type="email" name="email">
+  <input type="tel" name="phone">
+  <input type="text" name="business">
+  <textarea name="message"></textarea>
+</form>
+<form name="wizard-intake" netlify netlify-honeypot="bot-field" hidden>
+  <input type="text" name="name">
+  <input type="email" name="email">
+  <input type="tel" name="phone">
+  <input type="text" name="business">
+  <input type="text" name="industry">
+  <input type="text" name="package">
+  <textarea name="goals"></textarea>
+</form>
+<form name="sms-notify" netlify netlify-honeypot="bot-field" hidden>
+  <input type="hidden" name="form-name" value="sms-notify">
+  <input type="text" name="message">
+</form>
+<body>
+
+<!-- Skip Link -->
+<a href="#main" class="skip-link">Skip to main content</a>
+
+<!-- ============================================= -->
+<!-- NAVIGATION                                    -->
+<!-- ============================================= -->
+<nav class="nav" id="nav" role="navigation" aria-label="Main navigation">
+  <div class="nav__inner">
+    <a href="#" class="nav__logo" aria-label="Birdbrain Digital — Home">
+      <img class="nav__logo-dark" src="./birdbrain_logo_dark_bg_transparent.webp" alt="Birdbrain Digital" width="180" height="52" style="height:70px;width:auto;">
+      <img class="nav__logo-light" src="./birdbrain_logo_v1_horizontal.webp" alt="Birdbrain Digital" width="180" height="52" style="height:70px;width:auto;display:none;">
+    </a>
+
+    <ul class="nav__links" role="list">
+      <li class="nav__dropdown">
+        <button class="nav__dropdown-trigger" aria-expanded="false" aria-haspopup="true">
+          Industries
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+        </button>
+        <div class="nav__dropdown-menu" role="menu">
+          <div class="nav__dropdown-group">
+            <div class="nav__dropdown-group-title">Trades &amp; Home Services</div>
+            <a href="#how-it-works" role="menuitem">Plumbing</a>
+            <a href="#how-it-works" role="menuitem">HVAC</a>
+            <a href="#how-it-works" role="menuitem">Electrical</a>
+            <a href="#how-it-works" role="menuitem">Roofing</a>
+            <a href="#how-it-works" role="menuitem">Landscaping</a>
+            <a href="#how-it-works" role="menuitem">Pest Control</a>
+            <a href="#how-it-works" role="menuitem">Fire Prevention</a>
+            <a href="#how-it-works" role="menuitem">Cleaning</a>
+          </div>
+
+        </div>
+      </li>
+      <li><a href="#how-it-works">How It Works</a></li>
+      <li><a href="#pricing">Pricing</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <button class="nav__theme-toggle" data-theme-toggle aria-label="Switch to light mode">
+      <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+      <svg class="icon-moon" style="display:none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+    </button>
+
+    <a class='btn btn--cta-nav' href='/wizard'>Get Your Site</a>
+
+    <button class="nav__hamburger" aria-expanded="false" aria-label="Open menu" aria-controls="mobile-menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+  <ul class="mobile-menu__links" role="list">
+    <li><a href="#how-it-works">How It Works</a></li>
+    <li><a href="#pricing">Pricing</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <div class="mobile-menu__group-title">Trades &amp; Home Services</div>
+  <div class="mobile-menu__group">
+    <a href="#how-it-works">Plumbing</a>
+    <a href="#how-it-works">HVAC</a>
+    <a href="#how-it-works">Electrical</a>
+    <a href="#how-it-works">Roofing</a>
+    <a href="#how-it-works">Landscaping</a>
+    <a href="#how-it-works">Pest Control</a>
+    <a href="#how-it-works">Fire Prevention</a>
+    <a href="#how-it-works">Cleaning</a>
+  </div>
+
+  <div style="margin-top:var(--space-6)">
+    <a href="#contact" class="btn btn--primary" style="width:100%;text-align:center;">Get Your Site</a>
+  </div>
+</div>
+
+<!-- ============================================= -->
+<!-- HERO                                          -->
+<!-- ============================================= -->
+<section class="hero" id="hero">
+  <canvas class="hero__canvas" id="heroCanvas" aria-hidden="true"></canvas>
+
+  <div class="hero__inner">
+    <div class="hero__content">
+      <!-- Feature 4: Personalization Bar -->
+      <div class="personalization">
+        <span class="personalization__greeting" id="personalGreeting">Good afternoon — 3:25 PM</span>
+        <span class="personalization__divider"></span>
+        <span class="personalization__tagline">
+          <span class="personalization__tagline-inner" id="personalTaglineInner">Plumbers: 73% of emergency calls start with a voice search</span>
+        </span>
+      </div>
+
+      <!-- Feature 1: Kinetic Typography -->
+      <div class="hero__search-hook" aria-live="polite" aria-label="Common searches for local contractors">
+        <div class="hero__search-prefix">People are searching for</div>
+        <div class="hero__search-phrase" id="heroSearchPhrase">
+          <span class="hero__search-quote">&ldquo;</span><span id="heroSearchText">plumber near me</span><span class="hero__search-quote">&rdquo;</span>
+        </div>
+        <div class="hero__search-suffix">right now. Is your business the answer?</div>
+      </div>
+
+      <p class="hero__subtitle">Whether they ask Google, Siri, ChatGPT, or their Facebook neighbors — we make sure your name is the one that comes back.</p>
+
+      <p class="hero__tagline">It doesn't take a genius to understand AI and AEO.</p>
+
+      <div class="hero__ctas">
+        <a href="#how-it-works" class="btn btn--primary">See How It Works</a>
+        <a href="#contact" class="btn btn--ghost">Build Custom Site</a>
+      </div>
+
+      <div class="hero__trust-items">
+        <div class="hero__trust-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a3 3 0 0 0-3 3v1a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="22"/></svg>
+          Found on Siri &amp; Alexa
+        </div>
+        <div class="hero__trust-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          Google Maps Ready
+        </div>
+        <div class="hero__trust-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+          Under 1s Load Time
+        </div>
+      </div>
+    </div>
+
+    <!-- Hero Mockups -->
+    <div class="hero__mockups" aria-hidden="true">
+      <div class="hero__mockup-primary">
+        <div class="browser-mockup">
+          <div class="browser-mockup__bar">
+            <div class="browser-mockup__dots">
+              <div class="browser-mockup__dot browser-mockup__dot--red"></div>
+              <div class="browser-mockup__dot browser-mockup__dot--yellow"></div>
+              <div class="browser-mockup__dot browser-mockup__dot--green"></div>
+            </div>
+            <div class="browser-mockup__url">acmeplumbing.com</div>
+          </div>
+          <div class="browser-mockup__content">
+            <div class="mock-site__nav">
+              <div class="mock-site__logo"></div>
+              <div class="mock-site__nav-items">
+                <div class="mock-site__nav-item"></div>
+                <div class="mock-site__nav-item"></div>
+                <div class="mock-site__nav-item"></div>
+              </div>
+            </div>
+            <div class="mock-site__hero-text"></div>
+            <div class="mock-site__hero-sub"></div>
+            <div class="mock-site__cta"></div>
+            <div class="mock-site__cards">
+              <div class="mock-site__card"></div>
+              <div class="mock-site__card"></div>
+              <div class="mock-site__card"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div style="transform: perspective(900px) rotateY(-4deg) rotateX(2deg) scale(0.9); opacity:0.7; margin-top:-40px; margin-left:40px;">
+        <div class="browser-mockup">
+          <div class="browser-mockup__bar">
+            <div class="browser-mockup__dots">
+              <div class="browser-mockup__dot browser-mockup__dot--red"></div>
+              <div class="browser-mockup__dot browser-mockup__dot--yellow"></div>
+              <div class="browser-mockup__dot browser-mockup__dot--green"></div>
+            </div>
+            <div class="browser-mockup__url">flowproplumbing.com</div>
+          </div>
+          <div class="browser-mockup__content browser-mockup__content--mini">
+            <div class="mock-site__nav">
+              <div class="mock-site__logo" style="background:var(--brand-purple)"></div>
+              <div class="mock-site__nav-items"><div class="mock-site__nav-item"></div><div class="mock-site__nav-item"></div></div>
+            </div>
+            <div class="mock-site__hero-text" style="width:70%"></div>
+            <div class="mock-site__hero-sub" style="width:50%"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================= -->
+<!-- TRUST STRIP (Feature 5)                       -->
+<!-- ============================================= -->
+<section class="trust-strip" aria-label="Trust signals">
+  <div class="trust-strip__inner">
+    <div class="trust-badge" data-trust-pulse>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a3 3 0 0 0-3 3v1a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="22"/></svg>
+      Found on Siri &amp; Alexa
+    </div>
+    <div class="trust-badge" data-trust-pulse>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+      Google Maps Ready
+    </div>
+    <div class="trust-badge" data-trust-pulse>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+      Under 1s Load Time
+    </div>
+    <div class="trust-badge" data-trust-pulse>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+      AEO Optimized
+    </div>
+    <div class="trust-badge" data-trust-pulse>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h10"/><path d="M20 17l-3-3 3-3"/></svg>
+      Schema Structured
+    </div>
+  </div>
+</section>
+
+<!-- ============================================= -->
+<!-- MAIN CONTENT                                  -->
+<!-- ============================================= -->
+<main id="main">
+
+<!-- ============================================= -->
+<!-- BENEFITS                                      -->
+<!-- ============================================= -->
+<section class="section benefits" id="benefits">
+  <div class="section__inner">
+    <div class="section__label reveal">Why AEO Matters</div>
+    <h2 class="section__heading reveal">Old SEO Is Dying.<br>AI Search Is Here.</h2>
+    <p class="section__subheading reveal">Over 50% of searches are now voice-powered. AI assistants don't show ten blue links — they pick one answer and read it out loud. Right now, that answer is probably your competitor.</p>
+
+    <div class="benefits__grid">
+      <div class="benefit-card benefit-card--illuminate reveal">
+        <div class="benefit-card__icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+        </div>
+        <h3 class="benefit-card__title">The Problem</h3>
+        <p class="benefit-card__text">Traditional SEO gets you on page 1 of Google. But when a homeowner asks Siri "find a plumber near me" at 11pm, Google results don't matter. AI assistants use structured data, schema markup, and local authority signals to pick one answer — and read it out loud.</p>
+      </div>
+      <div class="benefit-card benefit-card--illuminate reveal">
+        <div class="benefit-card__icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+        </div>
+        <h3 class="benefit-card__title">The Solution</h3>
+        <p class="benefit-card__text">Answer Engine Optimization (AEO) structures your site so AI can understand and recommend it. We build schema markup, FAQ data, local business signals, and lightning-fast pages that AI assistants trust.</p>
+      </div>
+      <div class="benefit-card benefit-card--illuminate reveal">
+        <div class="benefit-card__icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg>
+        </div>
+        <h3 class="benefit-card__title">The Result</h3>
+        <p class="benefit-card__text">Your business becomes the answer AI reads out loud when someone in your area needs your service. More calls, more booked jobs, more revenue — from customers who were already pulling out their phone.</p>
+      </div>
+      <div class="benefit-card benefit-card--illuminate reveal">
+        <div class="benefit-card__icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21.5 2v6h-6M2.13 15.57a9 9 0 1 0 3.84-10.36L2 8M2.5 22v-6h6M21.87 8.43a9 9 0 1 0-3.84 10.36L22 16"/></svg>
+        </div>
+        <h3 class="benefit-card__title">The Reality</h3>
+        <p class="benefit-card__text">AI search isn't a "set it and forget it" game. The algorithms change constantly. We don't just build your site and disappear — we monitor, adapt, and feed the AI new data every month so you stay at the top.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRY IT RIGHT NOW                              -->
+<!-- ============================================= -->
+<section class="section try-it" id="try-it">
+  <div class="section__inner">
+    <div class="section__header">
+      <div class="section__label reveal">Try It Right Now</div>
+      <h2 class="section__heading reveal">Does AI <span>&ldquo;See&rdquo;</span> Your Business?</h2>
+      <p class="section__subheading reveal">Enter your trade and city below. We&rsquo;ll check what AI actually says when someone searches for your services &mdash; and scan your site for the signals that determine whether you get recommended.</p>
+    </div>
+
+    <!-- ── CHECKER TOOL ─────────────────────────────────────────── -->
+    <div class="checker" id="checker">
+
+      <!-- STEP 1: INTAKE FORM -->
+      <div class="checker__step checker__step--form" id="checker-form">
+        <div class="checker__form-grid">
+          <div class="checker__field">
+            <label class="checker__label" for="checker-trade">Your Trade</label>
+            <select class="checker__input" id="checker-trade">
+              <option value="">Select your trade&hellip;</option>
+              <option value="Plumber">Plumber</option>
+              <option value="HVAC Contractor">HVAC Contractor</option>
+              <option value="Electrician">Electrician</option>
+              <option value="Roofer">Roofer</option>
+              <option value="Landscaper">Landscaper</option>
+              <option value="Pest Control">Pest Control</option>
+              <option value="General Contractor">General Contractor</option>
+              <option value="Cleaning Service">Cleaning Service</option>
+              <option value="Fire Prevention">Fire Prevention</option>
+              <option value="Other">Other</option>
+            </select>
+          </div>
+          <div class="checker__field">
+            <label class="checker__label" for="checker-city">Your City</label>
+            <input class="checker__input" id="checker-city" type="text" placeholder="e.g. Naperville, IL" autocomplete="off" />
+          </div>
+          <div class="checker__field">
+            <label class="checker__label" for="checker-name">Your Name</label>
+            <input class="checker__input" id="checker-name" type="text" placeholder="First and last name" autocomplete="name" />
+          </div>
+          <div class="checker__field">
+            <label class="checker__label" for="checker-email">Email Address</label>
+            <input class="checker__input" id="checker-email" type="email" placeholder="you@yourbusiness.com" autocomplete="email" />
+          </div>
+          <div class="checker__field checker__field--full">
+            <label class="checker__label" for="checker-website">Your Website URL</label>
+            <input class="checker__input" id="checker-website" type="url" placeholder="https://yourbusiness.com" autocomplete="url" />
+          </div>
+        </div>
+        <div class="checker__error" id="checker-error" style="display:none;"></div>
+        <button class="btn btn--primary checker__submit" id="checker-submit" type="button">
+          Check My AI Visibility
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="18" height="18" style="margin-left:8px;vertical-align:middle;"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </button>
+        <p class="checker__privacy">No spam. No sales calls unless you want one. We&rsquo;ll email your full audit within 24 hours.</p>
+      </div>
+
+      <!-- STEP 2: LOADING STATE -->
+      <div class="checker__step checker__step--loading" id="checker-loading" style="display:none;">
+        <div class="checker__loading-inner">
+          <div class="checker__spinner"></div>
+          <div class="checker__loading-text" id="checker-loading-text">Asking AI about your trade in your city&hellip;</div>
+          <div class="checker__loading-sub">Scanning your website for AI signals&hellip;</div>
+        </div>
+      </div>
+
+      <!-- STEP 3: RESULTS -->
+      <div class="checker__step checker__step--results" id="checker-results" style="display:none;">
+
+        <!-- Signal Meter -->
+        <div class="checker__signal-wrap">
+          <div class="checker__signal-label">AI Visibility Signal</div>
+          <div class="checker__signal-bars" id="checker-bars">
+            <div class="checker__bar" data-bar="1"></div>
+            <div class="checker__bar" data-bar="2"></div>
+            <div class="checker__bar" data-bar="3"></div>
+          </div>
+          <div class="checker__signal-status" id="checker-signal-status">Not Detected</div>
+        </div>
+
+        <!-- AI Response -->
+        <div class="checker__ai-response">
+          <div class="checker__ai-label">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16" style="margin-right:6px;vertical-align:middle;"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+            What AI says when someone searches for your trade in <span id="checker-city-display"></span>:
+          </div>
+          <div class="checker__ai-text" id="checker-ai-text"></div>
+        </div>
+
+        <!-- Headline Findings -->
+        <div class="checker__findings">
+          <div class="checker__finding checker__finding--ai" id="checker-finding-ai">
+            <div class="checker__finding-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="20" height="20"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+            </div>
+            <div class="checker__finding-text" id="checker-finding-ai-text"></div>
+          </div>
+          <div class="checker__finding checker__finding--schema" id="checker-finding-schema">
+            <div class="checker__finding-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="20" height="20"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+            </div>
+            <div class="checker__finding-text" id="checker-finding-schema-text"></div>
+          </div>
+        </div>
+
+        <!-- Full Audit CTA -->
+        <div class="checker__audit-cta">
+          <div class="checker__audit-headline">Your full audit is on its way.</div>
+          <p class="checker__audit-body">We&rsquo;ll send a complete breakdown &mdash; what&rsquo;s missing, what your competitors are doing, and a specific fix plan &mdash; within 24 hours.</p>
+          <a href="#contact" class="btn btn--primary">Talk to Josh &mdash; By Phone, Video, or In Person</a>
+          <p class="checker__local">We are local and we support local relationships.</p>
+        </div>
+
+      </div>
+
+      <!-- STEP 4: LIMIT REACHED -->
+      <div class="checker__step checker__step--limit" id="checker-limit" style="display:none;">
+        <div class="checker__limit-inner">
+          <div class="checker__limit-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="40" height="40"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+          </div>
+          <div class="checker__limit-text" id="checker-limit-text">You&rsquo;ve reached the daily check limit.</div>
+          <a href="#contact" class="btn btn--primary" style="margin-top:1.5rem;">Contact Us for Your Full Audit</a>
+        </div>
+      </div>
+
+    </div>
+    <!-- ── END CHECKER TOOL ──────────────────────────────────────── -->
+
+  </div>
+</section>
+
+<!-- ============================================= -->
+<!-- TEMPLATES                                     -->
+<!-- ============================================= -->
+<!-- ============================================= -->
+<!-- PORTFOLIO SHOWCASE                            -->
+<!-- ============================================= -->
+<!-- ============================================= -->
+<!-- HOW IT WORKS                                  -->
+<!-- ============================================= -->
+<section class="section process-section" id="how-it-works">
+  <div class="section__inner">
+    <div class="section__header">
+      <div class="section__label reveal">The Process</div>
+      <h2 class="section__heading reveal">How Birdbrain <span>Actually Works</span></h2>
+      <p class="section__subheading reveal">Contractors understand systems. Getting your business found by AI works the same way — inspect, design, install, maintain.</p>
+    </div>
+
+    <div class="process-grid">
+
+      <div class="process-card reveal">
+        <div class="process-card__number">01</div>
+        <div class="process-card__label">Inspect</div>
+        <div class="process-card__sublabel">AEO AUDIT</div>
+        <p class="process-card__body">We analyze how tools like Google, Siri, and ChatGPT currently understand your business and identify exactly where visibility is missing. Most contractor websites were never built with these systems in mind.</p>
+        <ul class="process-card__list">
+          <li>AI Visibility Check</li>
+          <li>Trust Signal Gaps</li>
+          <li>Competitor Analysis</li>
+        </ul>
+      </div>
+
+      <div class="process-card reveal">
+        <div class="process-card__number">02</div>
+        <div class="process-card__label">Design</div>
+        <div class="process-card__sublabel">AEO STRUCTURE</div>
+        <p class="process-card__body">Once we know what's missing, we design the structure these systems need to clearly understand your services, your locations, and why your company should be the one they recommend.</p>
+        <ul class="process-card__list">
+          <li>Service Architecture</li>
+          <li>Location Signals</li>
+          <li>Structured Content</li>
+        </ul>
+      </div>
+
+      <div class="process-card reveal">
+        <div class="process-card__number">03</div>
+        <div class="process-card__label">Install</div>
+        <div class="process-card__sublabel">AI-READY WEBSITE</div>
+        <p class="process-card__body">We deploy a fast, clean website built from day one so tools like Google, Siri, and ChatGPT can clearly understand your business and connect you with people searching for help. Usually live within a week.</p>
+        <ul class="process-card__list">
+          <li>Under 1s Load Time</li>
+          <li>One-Tap Call &amp; Text</li>
+          <li>Live in ~1 Week</li>
+        </ul>
+      </div>
+
+      <div class="process-card reveal">
+        <div class="process-card__number">04</div>
+        <div class="process-card__label">Maintain</div>
+        <div class="process-card__sublabel">ONGOING AEO OPTIMIZATION</div>
+        <p class="process-card__body">AI systems evolve constantly. We continuously strengthen the signals that keep your company positioned as the recommended answer — because if you stop, competitors catch up. Think of it like maintenance for your visibility.</p>
+        <ul class="process-card__list">
+          <li>Monthly Updates</li>
+          <li>Google Business</li>
+          <li>AI Visibility Reports</li>
+        </ul>
+      </div>
+
+    </div>
+
+
+  </div>
+</section>
+
+<!-- WHY NEW SITE                                   -->
+<!-- ============================================= -->
+<section class="section why-new-site" id="why-new-site">
+  <div class="section__inner">
+    <div class="section__header">
+      <div class="section__label reveal">Why a New Website?</div>
+      <h2 class="section__heading reveal">Ranking on Google Used to Be Enough.<br><span>It Doesn't Carry the Weight It Used To.</span></h2>
+      <p class="section__subheading reveal">AI tools like ChatGPT and Google AI factor in more than where you rank — they look at whether your business is trustworthy, clearly described, and structured in a way they can understand. Most contractor sites were never built with that in mind.</p>
+    </div>
+
+    <div class="comparison-table reveal">
+      <div class="comparison-col comparison-col--old">
+        <div class="comparison-col__label">OLD APPROACH</div>
+        <ul class="comparison-col__list">
+          <li>Built for Google's 10 blue links</li>
+          <li>Months of SEO work, no guarantees</li>
+          <li>Complicated, expensive, unpredictable</li>
+          <li>Invisible to Siri, Alexa, ChatGPT</li>
+        </ul>
+      </div>
+      <div class="comparison-col comparison-col--new">
+        <div class="comparison-col__label">BIRDBRAIN APPROACH</div>
+        <ul class="comparison-col__list">
+          <li>Built for how AI assistants think</li>
+          <li>Live in about a week</li>
+          <li>Clean process, clear pricing</li>
+          <li>Recommended by Siri, Alexa, ChatGPT</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PUNCHY STATEMENT                               -->
+<!-- ============================================= -->
+<section class="section punchy-statement">
+  <div class="section__inner punchy-statement__inner">
+    <p class="punchy-statement__text reveal">We build the new one.<br>We maintain the signals.<br>You answer the phone.</p>
+    <a href="#contact" class="btn btn--secondary reveal" style="margin:0 auto;display:table;">See How It Works</a>
+  </div>
+</section>
+
+<!-- FOUNDING PARTNER                               -->
+<!-- ============================================= -->
+<section class="section founding-partner" id="founding-partner">
+  <div class="section__inner">
+    <div class="section__header">
+      <div class="section__label reveal">FOUNDING PARTNER PROGRAM</div>
+      <h2 class="section__heading reveal">We're Building Our First Round of <span>AI-Optimized Sites</span> Right Now.</h2>
+    </div>
+
+    <div class="founding-grid">
+      <div class="founding-card reveal">
+        <div class="founding-card__icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="28" height="28"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+        </div>
+        <div class="founding-card__title">Discounted Launch Pricing</div>
+        <div class="founding-card__body">Founding partner rates locked in for life</div>
+      </div>
+      <div class="founding-card reveal">
+        <div class="founding-card__icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="28" height="28"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+        </div>
+        <div class="founding-card__title">Priority Onboarding</div>
+        <div class="founding-card__body">First in line, fastest turnaround</div>
+      </div>
+      <div class="founding-card reveal">
+        <div class="founding-card__icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="28" height="28"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+        </div>
+        <div class="founding-card__title">Results Documented Together</div>
+        <div class="founding-card__body">We track and share your AI visibility growth</div>
+      </div>
+      <div class="founding-card reveal">
+        <div class="founding-card__icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="28" height="28"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+        </div>
+        <div class="founding-card__title">Full AEO Optimization</div>
+        <div class="founding-card__body">Everything included from day one</div>
+      </div>
+    </div>
+
+    <div class="founding-cta reveal">
+      <a href="#contact" class="btn btn--primary">Apply for Founding Partner Pricing</a>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING                                       -->
+<!-- ============================================= -->
+<!-- ============================================= -->
+<!-- PRICING                                       -->
+<!-- ============================================= -->
+<section class="section pricing" id="pricing">
+  <div class="section__inner">
+    <div>
+      <div class="section__label reveal">Pricing</div>
+      <h2 class="section__heading reveal" style="max-width:100%;">One Build. One System. Everything Included.</h2>
+      <p class="section__subheading reveal" style="margin-left:auto;margin-right:auto;max-width:680px;">Most agencies charge you less to do less, then sell you the rest as an add-on. That's not how this works. Half-measures don't get results in AI search, and I'm not interested in billing you extra for work I should have done anyway. One monthly rate. Everything included.</p>
+      <p class="reveal" style="text-align:center;font-size:var(--text-sm);color:var(--color-text-muted);margin-top:0;margin-bottom:var(--space-8);">Built for owner-operated local service businesses. Multi-location or enterprise? <a href="#contact" style="color:var(--color-primary);">Let's talk.</a></p>
+    </div>
+    <div class="pricing__grid pricing__grid--two-col">
+
+      <!-- The Build -->
+      <div class="pricing__card reveal">
+        <h3 class="pricing__tier">The Build</h3>
+        <div class="pricing__price">$2,000<span style="font-size:var(--text-base);font-weight:400;color:var(--color-text-muted);"> one-time</span></div>
+        <div class="pricing__setup">Custom AEO-optimized site + 60-day onboarding</div>
+        <ul class="pricing__features" role="list">
+          <li class="pricing__feature">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>
+            Custom site built for AI visibility
+          </li>
+          <li class="pricing__feature">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>
+            Full schema markup installed
+          </li>
+          <li class="pricing__feature">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>
+            Google Business Profile setup
+          </li>
+          <li class="pricing__feature">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>
+            60-day AEO indexing period included
+          </li>
+        </ul>
+        <a href="#contact" class="btn btn--ghost" style="width:100%;text-align:center;">Get Started</a>
+      </div>
+
+      <!-- The System -->
+      <div class="pricing__card pricing__card--popular reveal">
+        <div class="pricing__badge">Everything Included</div>
+        <h3 class="pricing__tier">The System</h3>
+        <div class="pricing__price">$595<span>/mo</span></div>
+        <div class="pricing__setup">Ongoing AEO management, content, and visibility</div>
+        <ul class="pricing__features" role="list">
+          <li class="pricing__feature">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>
+            Monthly schema &amp; AEO updates
+          </li>
+          <li class="pricing__feature">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>
+            AI-optimized blog content &amp; FAQs
+          </li>
+          <li class="pricing__feature">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>
+            Google Business optimization
+          </li>
+          <li class="pricing__feature">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>
+            Citation building &amp; NAP consistency
+          </li>
+          <li class="pricing__feature">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>
+            Monthly AI visibility report
+          </li>
+        </ul>
+        <a href="#contact" class="btn btn--primary" style="width:100%;text-align:center;">Get Started</a>
+      </div>
+
+    </div>
+
+    <!-- Revenue Calculator -->
+    <div class="calculator reveal">
+      <h3 class="calculator__title">Revenue Calculator</h3>
+      <div class="calculator__slider-group">
+        <div class="calculator__slider-label">
+          <span>Average Job Value</span>
+          <strong id="jobValueDisplay">$500</strong>
+        </div>
+        <input type="range" id="jobValue" class="calculator__range" min="100" max="5000" value="500" step="50" aria-label="Average job value">
+      </div>
+      <div class="calculator__slider-group">
+        <div class="calculator__slider-label">
+          <span>New Jobs Per Month</span>
+          <strong id="jobCountDisplay">5</strong>
+        </div>
+        <input type="range" id="jobCount" class="calculator__range" min="1" max="50" value="5" step="1" aria-label="Jobs per month">
+      </div>
+      <div class="calculator__results">
+        <div>
+          <div class="calculator__result-label">Monthly Revenue</div>
+          <div class="calculator__result-value" id="monthlyRevenue">$2,500</div>
+        </div>
+        <div>
+          <div class="calculator__result-label">Yearly Revenue</div>
+          <div class="calculator__result-value calculator__result-value--big" id="yearlyRevenue">$30,000</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ============================================= -->
+<!-- DESIGN PHILOSOPHY CALLOUT                     -->
+<!-- ============================================= -->
+<section class="section design-philosophy" id="design-philosophy">
+  <div class="section__inner">
+    <blockquote class="design-philosophy__quote reveal">
+      <p>"After 25 years in graphic design and branding, I've learned that one size fits all is a lie. Every site I build reflects the business it represents — not the last one I built."</p>
+      <cite>— Josh Glenn, Founder</cite>
+    </blockquote>
+    <p class="design-philosophy__body reveal">I make great-looking sites. Not templated, not cloned, not assembled from a kit. Each one is built to reflect your business, your market, and your standards. I rarely duplicate my own work — even when it would save me hours — because your competitors shouldn't be able to look at your site and see themselves.</p>
+  </div>
+</section>
+
+<!-- ============================================= -->
+
+<!-- ABOUT                                         -->
+<!-- ============================================= -->
+<section class="section about" id="about">
+  <div class="section__inner">
+    <div class="about__inner">
+      <div class="about__image-wrap reveal">
+        <img class="about__logo-dark" src="./birdbrain_logo_dark_bg_transparent.webp" alt="Birdbrain Digital logo" loading="lazy" decoding="async">
+        <img class="about__logo-light" src="./birdbrain_logo_v1_horizontal.webp" alt="Birdbrain Digital logo" loading="lazy" decoding="async" style="display:none;">
+      </div>
+      <div class="about__text">
+        <div class="section__label reveal">About</div>
+        <h2 class="about__name reveal">Josh Glenn</h2>
+        <div class="about__role reveal">Founder, Birdbrain Digital</div>
+        <p class="about__bio reveal">Yeah, we called ourselves Birdbrain Digital. On purpose.</p>
+        <p class="about__tagline-pull reveal">"It doesn't take a genius to understand AI and AEO."</p>
+        <p class="about__bio reveal">We aren't some stuck-up, too-good-for-you agency full of tech bros throwing around SaaS acronyms and charging you for the privilege of being confused.</p>
+        <p class="about__bio reveal">I'm Josh — based in Palos Park. I started this because I watched too many hard-working plumbers, roofers, and HVAC guys get taken for a ride by "marketing gurus" who sold them a $5,000 website that didn't bring in a single phone call.</p>
+        <p class="about__bio reveal">So I built something different. One price. Everything in. I don't have a junior account manager handling your account while I'm pitching the next client. When you work with Birdbrain, you work with me. And I don't move on to the next thing until yours is working.</p>
+        <p class="about__bio reveal">I also bring 25+ years of graphic design and branding to every site I build. I'm particular about the work — I fight the templated look every time, and I rarely clone my own designs even when it would save me hours. Your site should look like your business, not like a theme someone bought on the internet.</p>
+        <p class="about__bio reveal">We're down-to-earth, we answer the phone, and we actually like working with local business owners. We also know that AI search isn't a one-time fix. It's a living, breathing thing that requires constant feeding and adjustment. That's why we stick around to do the work month after month.</p>
+        <p class="about__bio reveal">The name is a filter: if you want a stuffy corporate agency, we're not it. But if you want a guy you could grab a beer with—who also happens to know exactly how to keep your business at the top of AI search—welcome home.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================= -->
+<!-- CONTACT                                       -->
+<!-- ============================================= -->
+<section class="section contact" id="contact">
+  <div class="contact__inner">
+    <div class="section__label reveal">Get Started</div>
+    <h2 class="section__heading reveal">Ready to be "The Guy"?</h2>
+    <p class="section__subheading reveal" style="margin-left:auto;margin-right:auto;">Answer a few quick questions and we'll put together a custom proposal. Takes less than 2 minutes — Josh responds within hours.</p>
+
+    <div class="contact__wizard-cta reveal" style="margin-top:var(--space-8);display:flex;flex-direction:column;align-items:center;gap:var(--space-6);">
+      <a class='btn btn--primary' href='/wizard' style='font-size:var(--text-lg);padding:var(--space-4) var(--space-8);display:inline-flex;align-items:center;gap:var(--space-3);'>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="24" height="24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+        Start Your Project Wizard
+      </a>
+      <p style="font-size:var(--text-sm);color:var(--color-text-muted);max-width:400px;text-align:center;">
+        Choose your industry, tell us about your goals, and pick your package — all in one streamlined flow.
+      </p>
+    </div>
+
+    <p style="margin-top:var(--space-8);font-size:var(--text-xs);color:var(--color-text-faint);">
+      Prefer email? <a href="mailto:joshua@birdbraindigital.com" style="color:var(--color-primary);">joshua@birdbraindigital.com</a>
+    </p>
+  </div>
+</section>
+
+</main>
+
+<!-- ============================================= -->
+<!-- FOOTER                                        -->
+<!-- ============================================= -->
+<footer class="footer">
+  <div class="footer__inner">
+    <div class="footer__logo">
+      <img class="footer__logo-dark" src="./birdbrain_logo_stacked.webp" alt="Birdbrain Digital" width="80" height="80" style="height:60px;width:auto;" loading="lazy" decoding="async">
+      <img class="footer__logo-light" src="./birdbrain_logo_v1_horizontal.webp" alt="Birdbrain Digital" width="120" height="40" style="height:60px;width:auto;display:none;" loading="lazy" decoding="async">
+    </div>
+    <ul class="footer__links" role="list">
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#benefits">Why AEO</a></li>
+      <li><a href="#how-it-works">How It Works</a></li>
+      <li><a href="#pricing">Pricing</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="footer__right">
+      <a href="mailto:joshua@birdbraindigital.com" style="color:var(--color-text-muted);">joshua@birdbraindigital.com</a>
+    </div>
+  </div>
+  <div class="footer__tagline">It doesn't take a genius to understand AI and AEO.</div>
+  <div class="footer__copyright">
+    &copy; 2026 Birdbrain Digital &mdash; Palos Park, IL. All rights reserved.
+  </div>
+<div style="text-align:center;padding:1rem 0;border-top:1px solid rgba(255,255,255,0.08);margin-top:1.5rem">
+  <a href='/privacy-policy' style='color:rgba(255,255,255,0.5);font-size:0.875rem;margin:0 1rem;text-decoration:none'>Privacy Policy</a>
+  <a href='/terms-of-service' style='color:rgba(255,255,255,0.5);font-size:0.875rem;margin:0 1rem;text-decoration:none'>Terms of Service</a>
+</div>
+</footer>
+
+<!-- ============================================= -->
+<!-- CHATBOT (Feature 3)                           -->
+<!-- ============================================= -->
+<div class="chatbot" id="chatbot">
+  <div class="chatbot__panel" id="chatbotPanel" aria-hidden="true" role="dialog" aria-label="Chat with Birdbrain AI">
+    <div class="chatbot__header">
+      <div class="chatbot__header-title"><span class="dot"></span> Birdbrain AI</div>
+      <button class="chatbot__close" id="chatbotClose" aria-label="Close chat">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+    <div class="chatbot__messages" id="chatbotMessages" aria-live="polite"></div>
+    <div class="chatbot__input-row">
+      <input type="text" class="chatbot__input" id="chatbotInput" placeholder="Ask me anything..." aria-label="Type a message">
+      <button class="chatbot__send" id="chatbotSend" aria-label="Send message">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+      </button>
+    </div>
+  </div>
+  <button class="chatbot__bubble" id="chatbotBubble" aria-expanded="false" aria-label="Open chat">
+    <svg class="chatbot__bubble-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+    <svg class="chatbot__bubble-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg>
+  </button>
+</div>
+
+<!-- JavaScript -->
+<script src="./app.js" defer></script>
+
+  <script src="checker.js"></script>
+</body>
+</html>

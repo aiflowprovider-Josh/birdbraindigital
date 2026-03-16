@@ -1,0 +1,8 @@
+{
+  "name": "birdbrain-functions",
+  "version": "1.0.0",
+  "description": "Netlify functions for Birdbrain Digital AI Visibility Checker",
+  "engines": {
+    "node": ">=18"
+  }
+}
