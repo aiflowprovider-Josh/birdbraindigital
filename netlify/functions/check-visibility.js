@@ -41,7 +41,7 @@ function callOpenAI(prompt) {
     if (!apiKey) return reject(new Error('Missing OPENAI_API_KEY'));
 
     const body = JSON.stringify({
-      model: 'gpt-4.1-mini',
+      model: 'gpt-4o-mini',
       messages: [
         {
           role: 'system',
