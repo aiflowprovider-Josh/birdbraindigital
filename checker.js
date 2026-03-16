@@ -22,7 +22,7 @@
     const city    = document.getElementById('checker-city').value.trim();
     const name    = document.getElementById('checker-name').value.trim();
     const email   = document.getElementById('checker-email').value.trim();
-    const website = document.getElementById('checker-website').value.trim();
+    let website   = document.getElementById('checker-website').value.trim();
 
     if (!trade || !city || !name || !email || !website) {
       showError('Please fill in all fields before running your check.');
